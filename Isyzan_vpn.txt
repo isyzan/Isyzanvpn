@@ -1,11 +1,11 @@
 # Isyzan vpn🐱
 # Поддержка: @isyzan
 # Канал: @isy_zan1
-# Обновлено: 2026-12-06 03:07:51
+# Обновлено: 2026-12-06 13:10:34
 # Рабочие серверы + 20 нерабочих (для теста)
 
-iad1::hwgv6-1796526470787-08efca0b8007
-
-Payment required
 DEPLOYMENT_DISABLED
 
+
+sfo1::l85fh-1796562633891-b1dd73188467
+Payment required
