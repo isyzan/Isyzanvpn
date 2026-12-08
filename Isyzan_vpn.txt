@@ -1,11 +1,7 @@
 # Isyzan vpn🐱
 # Поддержка: @isyzan
 # Канал: @isy_zan1
-# Обновлено: 2026-12-07 14:58:59
+# Обновлено: 2026-12-08 04:54:40
 # Рабочие серверы + 20 нерабочих (для теста)
 
-Payment required
-cle1::kmzjd-1796655538848-399dc740c9b7
-DEPLOYMENT_DISABLED
-
-
+GitHub error: 404
